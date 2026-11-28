@@ -5,8 +5,8 @@
 **Auto-Drive für Rennspiele mit Navi-Route – von Aether Software.** Setz im Spiel ein Ziel, drück **F8**, und Focus fährt die Route: lenkt nach den blauen Pfeilen auf der Straße, liest die Minimap und geht vor engen Kurven vom Gas. Zuerst für **Forza Horizon 5**.
 
 ## ⬇ Download
-- **Windows:** [AETHER-Focus.exe herunterladen](https://github.com/pralle7747-max/AETHER-Focus/releases/latest/download/AETHER-Focus.exe)
-- **Mac:** [Apple Silicon](https://github.com/pralle7747-max/AETHER-Focus/releases/latest/download/Aether-Focus-mac-arm64.zip) · [Intel](https://github.com/pralle7747-max/AETHER-Focus/releases/latest/download/Aether-Focus-mac-intel.zip)
+- **Windows:** [AETHER-Focus.exe herunterladen](https://github.com/AetherSoftwareInc/AETHER-Focus/releases/latest/download/AETHER-Focus.exe)
+- **Mac:** [Apple Silicon](https://github.com/AetherSoftwareInc/AETHER-Focus/releases/latest/download/Aether-Focus-mac-arm64.zip) · [Intel](https://github.com/AetherSoftwareInc/AETHER-Focus/releases/latest/download/Aether-Focus-mac-intel.zip)
 - oder bequem über den **Aether Launcher** installieren.
 
 Windows 10/11 mit Microsoft Edge WebView2 · macOS 10.15+ (Freigaben: Bedienungshilfen, Eingabeüberwachung, Bildschirmaufnahme). Keine Admin-Rechte nötig, Focus aktualisiert sich automatisch.
